@@ -275,6 +275,7 @@ machines:
         - tinja
         - cewl
         - joomscan
+        - jxplorer
       pip2:
         - impacket
         - termcolor
