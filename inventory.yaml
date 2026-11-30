@@ -288,6 +288,7 @@ machines:
         - pysmb
         - pwntools
         - wesng
+        - powerview
 ssh:
   machines:
     - wsl
