@@ -427,6 +427,7 @@ nvim:
 poc:
   machines:
     - wsl
+    - kali
   paths:
     - /home/master/poc
 powershell:
