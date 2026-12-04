@@ -427,9 +427,13 @@ nvim:
 poc:
   machines:
     - wsl
-    - kali
   paths:
     - /home/master/poc
+htb:
+  machines:
+    - wsl
+  paths:
+    - /home/master/htb
 powershell:
   machines:
     - wsl
