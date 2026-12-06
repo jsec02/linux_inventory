@@ -247,6 +247,8 @@ machines:
         - samba
         - smbmap
         - bloodhound.py
+        - docker.io
+        - docker-compose
         - mdbtools
         - pst-utils
         - powersploit
