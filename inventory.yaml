@@ -246,7 +246,6 @@ machines:
         - zaproxy
         - samba
         - smbmap
-        - bloodhound
         - bloodhound.py
         - mdbtools
         - pst-utils
