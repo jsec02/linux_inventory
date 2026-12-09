@@ -302,7 +302,6 @@ ssh:
     - /home/master/.ssh
     - /root/.ssh
     - /etc/ssh
-  sudo: true
 inventory:
   machines:
     - wsl
@@ -397,19 +396,16 @@ lightdm:
     - kali
   paths:
     - /etc/lightdm/lightdm.conf
-  sudo: true
 navidrome:
   machines:
     - pi
   paths:
     - /etc/navidrome
-  sudo: true
 networkmanager:
   machines:
     - kali
   paths:
     - /etc/NetworkManager/NetworkManager.conf
-  sudo: true
 nftables:
   machines:
     - wsl
@@ -417,7 +413,6 @@ nftables:
     - kali
   paths:
     - /etc/nftables.conf
-  sudo: true
 nvim:
   machines:
     - wsl
@@ -464,7 +459,6 @@ resolv:
     - kali
   paths:
     - /etc/resolv.conf
-  sudo: true
 services:
   machines:
     - pi
@@ -472,7 +466,6 @@ services:
     - /etc/systemd/system/riven-sniper.service
     - /etc/systemd/system/qbittorrent-nox.service
     - /etc/systemd/system/glances-web.service
-  sudo: true
 sql:
   machines:
     - wsl
@@ -495,13 +488,11 @@ wireguard:
     - pi
   paths:
     - /etc/wireguard
-  sudo: true
 wsl:
   machines:
     - wsl
   paths:
     - /etc/wsl.conf
-  sudo: true
 yazi:
   machines:
     - wsl
@@ -533,13 +524,11 @@ sudo:
   paths:
     - /etc/sudoers
     - /etc/sudoers.d/mksym
-  sudo: true
 sysctl:
   machines:
     - pi
   paths:
     - /etc/sysctl.d/99-ipv6.conf
-  sudo: true
 bin:
   machines:
     - kali
