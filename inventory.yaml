@@ -292,6 +292,7 @@ machines:
         - pwntools
         - wesng
         - powerview
+        - hexdump
 ssh:
   machines:
     - wsl
