@@ -562,3 +562,8 @@ webshells:
     - kali
   paths:
     - /home/master/webshells
+alacritty:
+  machines:
+    - kali
+  links:
+    /home/master/dotfiles/alacritty: /home/master/.config/alacritty
