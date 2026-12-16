@@ -278,6 +278,7 @@ machines:
         - joomscan
         - jxplorer
         - chisel
+        - alacritty
       pip2:
         - impacket
         - termcolor
