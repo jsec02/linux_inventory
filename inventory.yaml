@@ -573,3 +573,8 @@ alacritty:
     - kali
   links:
     /home/master/dotfiles/alacritty: /home/master/.config/alacritty
+diagrams:
+  machines:
+    - wsl
+  paths:
+    - /home/master/diagrams
