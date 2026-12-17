@@ -515,6 +515,11 @@ codex:
     - wsl
   links:
     /home/master/dotfiles/codex/config.toml: /home/master/.codex/config.toml
+opencode:
+  machines:
+    - wsl
+  links:
+    /home/master/dotfiles/opencode: /home/master/.config/opencode
 zellij:
   machines:
     - wsl
