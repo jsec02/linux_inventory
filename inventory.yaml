@@ -294,6 +294,7 @@ machines:
         - wesng
         - powerview
         - hexdump
+        - python-gitlab
 ssh:
   machines:
     - wsl
