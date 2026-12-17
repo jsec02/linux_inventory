@@ -510,6 +510,11 @@ yazi:
     - kali
   links:
     /home/master/dotfiles/yazi: /home/master/.config/yazi
+codex:
+  machines:
+    - wsl
+  links:
+    /home/master/dotfiles/codex/config.toml: /home/master/.codex/config.toml
 zellij:
   machines:
     - wsl
